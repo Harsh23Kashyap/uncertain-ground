@@ -1,0 +1,39 @@
+{
+  "osf_node": "284yv",
+  "paper": "https://arxiv.org/abs/2206.07271v4",
+  "paper_reading": "All1590extractedlines including references,appendices,tablesandcaptions",
+  "analysis_reading": "All326lines analysis.Rmd and full README; source R not executed",
+  "reuse_boundary": "No explicit license in node metadata; rawCSV andRscript not redistributed. Derived aggregate counts only; no profile-text acquisition or redaction recovery.",
+  "files": {
+    "sources/released/main_study_1_airbnb.csv": {
+      "url": "https://osf.io/download/gm63s/",
+      "osf_id": "63725bb730bbfc2d8c27e6be",
+      "bytes": 28831409,
+      "sha256": "e8d31bd4d6aa2516e5d53adadca7c691129a49570ad5020efe2f2b2f031e9049"
+    },
+    "sources/released/readme.md": {
+      "url": "https://osf.io/download/zagtd/",
+      "osf_id": "6402e9e38604900054087da5",
+      "bytes": 1617,
+      "sha256": "702247aa81415cbf1e6563ae41addacf8fb484bee55780ec6f7a4f2f81ffbf30"
+    },
+    "sources/released/main_study_3_guru.csv": {
+      "url": "https://osf.io/download/phe5d/",
+      "osf_id": "63725bbd64d67e2e3ca07ac7",
+      "bytes": 8369909,
+      "sha256": "731df62a91a46f32807eb8f4081650f8fdda705423ef7cb08e16d83857089367"
+    },
+    "sources/released/main_study_2_okcupid.csv": {
+      "url": "https://osf.io/download/ypeb9/",
+      "osf_id": "63725bb864d67e2e34a07909",
+      "bytes": 10333370,
+      "sha256": "e841f05336d421d2c1c85356560b7c68033e9a773ca7be0442ef28f6251097e1"
+    },
+    "sources/released/analysis.Rmd": {
+      "url": "https://osf.io/download/u7tsg/",
+      "osf_id": "63725ba762924420a194096f",
+      "bytes": 15072,
+      "sha256": "7710f0f95b5f8b36b78d9babcf295ee491a2413c0c50bf8b04611552b016c13c"
+    }
+  }
+}
