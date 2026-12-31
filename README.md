@@ -1,5 +1,7 @@
 # Uncertain Ground
 
+[Study website](https://harsh23kashyap.github.io/uncertain-ground/)
+
 An aggregate reanalysis and decision-accounting desk for **Human Heuristics for AI-Generated Language Are Flawed** (Jakesch, Hancock and Naaman; PNAS 2023). The application makes the trade-off between confidence, coverage and explicit error costs inspectable.
 
 ## Findings
